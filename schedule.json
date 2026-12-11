@@ -1,96 +1,70 @@
 {
-  "period": "с 07.12.2026 по 12.12.2026",
-  "pdf": "https://www.ktmops.ru/upload/medialibrary/661/yoqplrcqgm4w3zmkyqws2okso3i0exj9.pdf",
+  "period": "с 14.12.2026 по 19.12.2026",
+  "pdf": "https://www.ktmops.ru/upload/medialibrary/7f5/pij0oskweh0vk7nq1o898t31o920h3m0.pdf",
   "days": {
     "mon": [
       {
         "num": 1,
-        "subject": "—",
-        "room": "",
+        "subject": "Физика",
+        "room": "9",
         "note": ""
       },
       {
         "num": 2,
-        "subject": "—",
-        "room": "",
+        "subject": "Физика",
+        "room": "9",
         "note": ""
       },
       {
         "num": 3,
-        "subject": "Русский язык",
-        "room": "9",
-        "note": "семестровая"
+        "subject": "Обществознание",
+        "room": "13",
+        "note": ""
       },
       {
         "num": 4,
-        "subject": "Краеведение",
-        "room": "9",
+        "subject": "Родная литература",
+        "room": "15",
         "note": ""
       }
     ],
     "tue": [
       {
         "num": 1,
-        "subject": "Основы безопасности и защиты Родины",
-        "room": "6",
-        "note": "семестровая"
-      },
-      {
-        "num": 2,
-        "subject": "История",
-        "room": "12",
+        "subject": "Физика",
+        "room": "13",
         "note": ""
       },
       {
+        "num": 2,
+        "subject": "перед ом Физика",
+        "room": "13",
+        "note": "экзамен, консультация"
+      },
+      {
         "num": 3,
-        "subject": "Литература",
-        "room": "9",
-        "note": "семестровая"
+        "subject": "Обществознание",
+        "room": "13",
+        "note": "диф. зачёт, зачёт"
       },
       {
         "num": 4,
-        "subject": "Краеведение",
-        "room": "9",
+        "subject": "—",
+        "room": "",
         "note": ""
       }
     ],
     "wed": [
       {
         "num": 1,
-        "subject": "Краеведение",
-        "room": "13",
+        "subject": "—",
+        "room": "",
         "note": ""
       },
       {
         "num": 2,
         "subject": "Краеведение",
-        "room": "13",
-        "note": ""
-      },
-      {
-        "num": 3,
-        "subject": "Экология",
-        "room": "12",
-        "note": ""
-      },
-      {
-        "num": 4,
-        "subject": "Физическая культура",
-        "room": "с.з",
-        "note": ""
-      }
-    ],
-    "thu": [
-      {
-        "num": 1,
-        "subject": "Экология",
-        "room": "12",
-        "note": ""
-      },
-      {
-        "num": 2,
-        "subject": "Физика",
-        "room": "6",
+        "room": "9",
         "note": ""
       },
       {
@@ -101,55 +75,81 @@
       },
       {
         "num": 4,
+        "subject": "География Биология",
+        "room": "79",
+        "note": "семестровая"
+      }
+    ],
+    "thu": [
+      {
+        "num": 1,
+        "subject": "География",
+        "room": "9",
+        "note": ""
+      },
+      {
+        "num": 2,
+        "subject": "Физическая культура , с . з",
+        "room": "",
+        "note": "диф. зачёт, зачёт"
+      },
+      {
+        "num": 3,
         "subject": "Основы проектной деятельности",
-        "room": "6",
+        "room": "8",
+        "note": ""
+      },
+      {
+        "num": 4,
+        "subject": "Родная литература",
+        "room": "8",
         "note": ""
       }
     ],
     "fri": [
       {
         "num": 1,
-        "subject": "История",
-        "room": "7",
-        "note": "семестровая"
+        "subject": "Экология",
+        "room": "14",
+        "note": ""
       },
       {
         "num": 2,
-        "subject": "Биология",
-        "room": "13",
+        "subject": "Экология",
+        "room": "14",
         "note": ""
       },
       {
         "num": 3,
-        "subject": "Родная литература",
-        "room": "",
+        "subject": "Информатика",
+        "room": "6",
         "note": ""
       },
       {
         "num": 4,
-        "subject": "Родная литература",
-        "room": "",
-        "note": ""
+        "subject": "перед ом Информатика",
+        "room": "9",
+        "note": "экзамен, консультация"
       }
     ],
     "sat": [
       {
         "num": 1,
-        "subject": "—",
+        "subject": "География 12",
         "room": "",
         "note": ""
       },
       {
         "num": 2,
-        "subject": "—",
+        "subject": "География , 1 2",
         "room": "",
-        "note": ""
+        "note": "семестровая"
       },
       {
         "num": 3,
-        "subject": "—",
+        "subject": "перед ом Математика 7",
         "room": "",
-        "note": ""
+        "note": "экзамен, консультация"
       },
       {
         "num": 4,
